@@ -1,30 +1,44 @@
 {
-  "version": "48.0.0",
+  "version": "53.0.0",
   "files": {
-    "4e81d1590504dce642b87042b0999db745220956ae69e7441a66475972723162": {
-      "displayName": "AWS679f53fac002430cb0da5b7982bd2287/Code",
+    "cfbf5a5131dd09a7da32f3aaaefc829e42a56dc8ff79048b2624b78405c36139": {
+      "displayName": "GluePartitionIndexHandler/Code",
       "source": {
-        "path": "asset.4e81d1590504dce642b87042b0999db745220956ae69e7441a66475972723162",
+        "path": "asset.cfbf5a5131dd09a7da32f3aaaefc829e42a56dc8ff79048b2624b78405c36139",
         "packaging": "zip"
       },
       "destinations": {
-        "current_account-current_region-29dbdb89": {
+        "current_account-current_region-f5940df7": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "4e81d1590504dce642b87042b0999db745220956ae69e7441a66475972723162.zip",
+          "objectKey": "cfbf5a5131dd09a7da32f3aaaefc829e42a56dc8ff79048b2624b78405c36139.zip",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }
     },
-    "bbc3aae66cf38677c6ce443385671e4360ee264d5199e01767574a79a519223b": {
+    "d14e70c8c1d5d6c32025ea07c4b9ed67be449820cf578659c9deb07160688c0e": {
+      "displayName": "GluePartitionIndexProvider/framework-onEvent/Code",
+      "source": {
+        "path": "asset.d14e70c8c1d5d6c32025ea07c4b9ed67be449820cf578659c9deb07160688c0e",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-9e5c0bf1": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "d14e70c8c1d5d6c32025ea07c4b9ed67be449820cf578659c9deb07160688c0e.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "6dff30960f78eb375cb4802eab9f21960c73cab7c7cd357b2caeb6281d72b180": {
       "displayName": "aws-cdk-glue Template",
       "source": {
         "path": "aws-cdk-glue.template.json",
         "packaging": "file"
       },
       "destinations": {
-        "current_account-current_region-7a9c97d7": {
+        "current_account-current_region-44eb4b7c": {
           "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
-          "objectKey": "bbc3aae66cf38677c6ce443385671e4360ee264d5199e01767574a79a519223b.json",
+          "objectKey": "6dff30960f78eb375cb4802eab9f21960c73cab7c7cd357b2caeb6281d72b180.json",
           "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
         }
       }

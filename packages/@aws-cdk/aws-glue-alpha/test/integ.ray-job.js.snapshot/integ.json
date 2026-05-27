@@ -1,5 +1,5 @@
 {
-  "version": "38.0.1",
+  "version": "53.0.0",
   "testCases": {
     "aws-glue-ray-job-integ-test/DefaultTest": {
       "stacks": [
@@ -8,5 +8,6 @@
       "assertionStack": "aws-glue-ray-job-integ-test/DefaultTest/DeployAssert",
       "assertionStackName": "awsgluerayjobintegtestDefaultTestDeployAssert7A3FC747"
     }
-  }
+  },
+  "minimumCliVersion": "2.1123.0"
 }
